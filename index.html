@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electric Car Store</title>
+
+
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+  
+    
+    <nav class="nav">
+      <div class="nav__left">
+        <span class="material-icons nav__hamburger" aria-hidden="true">menu</span>
+        <a href="#" class="logo">⚡ eCar</a>
+      </div>
+      <ul class="nav__center">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Modelos</a></li>
+        <li><a href="#">Cargadores</a></li>
+        <li><a href="#">Promos</a></li>
+      </ul>
+      <div class="nav__right">
+        <a href="#" class="nav__icon" aria-label="Buscar"><span class="material-icons" aria-hidden="true">search</span></a>
+        <a href="#" class="nav__icon" aria-label="Favoritos"><span class="material-icons" aria-hidden="true">favorite_border</span></a>
+        <a href="#" class="nav__icon" aria-label="Carrito"><span class="material-icons" aria-hidden="true">shopping_cart</span></a>
+        <a href="#" class="btn btn--primary">Ingresar</a>
+      </div>
+    </nav>
+
+    
+    <aside class="filters">
+      <h2>Filtros</h2>
+      <form class="filters__form">
+        <fieldset>
+          <legend>Rango de precio</legend>
+          <label><input type="checkbox" /> &lt; $20.000.000</label>
+          <label><input type="checkbox" /> $20M – $30M</label>
+          <label><input type="checkbox" /> $30M – $45M</label>
+          <label><input type="checkbox" /> &gt; $45M</label>
+        </fieldset>
+        <fieldset>
+          <legend>Autonomía</legend>
+          <label><input type="radio" name="range" /> 250+ km</label>
+          <label><input type="radio" name="range" /> 350+ km</label>
+          <label><input type="radio" name="range" /> 450+ km</label>
+        </fieldset>
+        <fieldset>
+          <legend>Tipo</legend>
+          <label><input type="checkbox" /> Hatchback</label>
+          <label><input type="checkbox" /> Sedan</label>
+          <label><input type="checkbox" /> SUV</label>
+          <label><input type="checkbox" /> Pickup</label>
+        </fieldset>
+        <button type="button" class="btn btn--ghost">Aplicar</button>
+      </form>
+    </aside>
+
+   
+    <main class="main">
+      <header class="main__header">
+        <h1>Tienda de Autos Eléctricos</h1>
+        <p>Encuentra tu próximo auto eléctrico. Envíos en todo Chile ⚡</p>
+      </header>
+
+      <section class="products">
+       
+        <article class="card">
+          <img src="assets/img/bolt ev.jpg" alt="auto compacto "/>
+          <div class="card__body">
+            <h3>eBolt Compact</h3>
+            <p class="muted">Autonomía 320 km • 0-100 km/h 7.1s</p>
+            <div class="card__price">$22.990.000</div>
+            <div class="card__actions">
+              <button class="btn btn--primary">Agregar</button>
+              <button class="btn btn--ghost">Detalles</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/volt sedab pro.jpg" alt="Sedán eléctrico " />
+          <div class="card__body">
+            <h3>Volt Sedan Pro</h3>
+            <p class="muted">Autonomía 450 km • Pilot Assist</p>
+            <div class="card__price">$34.490.000</div>
+            <div class="card__actions">
+              <button class="btn btn--primary">Agregar</button>
+              <button class="btn btn--ghost">Detalles</button>
+            </div>
+          </div>
+        </article>
+
+      
+        <article class="card">
+          <img src="assets/img/ion suv.jpg" alt="SUV eléctrico " />
+          <div class="card__body">
+            <h3>Ion SUV X</h3>
+            <p class="muted">Autonomía 510 km • AWD</p>
+            <div class="card__price">$42.990.000</div>
+            <div class="card__actions">
+              <button class="btn btn--primary">Agregar</button>
+              <button class="btn btn--ghost">Detalles</button>
+            </div>
+          </div>
+        </article>
+
+        
+        <article class="card">
+          <img src="assets/img/thunder picup.jpg" alt="Pickup eléctrica gris" />
+          <div class="card__body">
+            <h3>Thunder Pickup</h3>
+            <p class="muted">Autonomía 480 km • Carga 1.2t</p>
+            <div class="card__price">$49.990.000</div>
+            <div class="card__actions">
+              <button class="btn btn--primary">Agregar</button>
+              <button class="btn btn--ghost">Detalles</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+   
+    <footer class="footer">
+      <p>© 2025 Electric Car Store. Todos los derechos reservados.</p>
+      <ul class="footer__links">
+        <li><a href="#">Términos</a></li>
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
